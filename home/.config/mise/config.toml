@@ -29,6 +29,9 @@ kustomize = "5.8.3"
 shellcheck = "0.12.0"
 "github:Lucky3028/cos" = "1.0.5"
 cargo-binstall = "1.30.0"
+sops = "3.13.3"
+age = "1.4.0"
+opentofu = "1.13.12"
 
 [hooks]
 postinstall = "$MISE_CONFIG_HOME/hooks/postinstall.sh"
