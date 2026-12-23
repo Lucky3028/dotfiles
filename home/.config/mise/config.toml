@@ -31,7 +31,7 @@ shellcheck = "0.12.0"
 cargo-binstall = "1.31.0"
 sops = "3.13.3"
 age = "1.4.0"
-opentofu = "1.13.12"
+opentofu = "1.13.13"
 
 [hooks]
 postinstall = "$MISE_CONFIG_HOME/hooks/postinstall.sh"
