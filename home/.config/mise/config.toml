@@ -3,7 +3,7 @@
 gh = "2.108.0"
 "github:sharkdp/bat" = "0.27.0"
 "github:bitwarden/clients" = { version = "2026.11.2", version_prefix = "cli-v", matching_regex = "^bw-oss-(linux|macos|windows)(-arm64)?-" }
-cargo-make = "0.38.3"
+cargo-make = "0.39.0"
 "cargo:jj-starship" = "0.7.4"
 "cargo:zabrze" = "0.7.4"
 "github:eza-community/eza" = "0.23.5"
